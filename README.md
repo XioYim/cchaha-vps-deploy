@@ -1,6 +1,6 @@
 # cchaha-vps-deploy
 
-视频说明：https://www.bilibili.com/video/BV1g3CzznEu5
+[B站视频说明](https://www.bilibili.com/video/BV1g3CzznEu5)
 
 让 Claude Code 跑在VPS服务器上，用你自己的订阅账号。然后用的是很强大的开源项目[cc-haha](https://github.com/NanmiCoder/cc-haha)链接双端。
 
@@ -14,7 +14,7 @@
 
 ## 还没有 VPS
 
-我用的是雨云，这是我的邀请链接，拿它注册有 5 折优惠券
-https://www.rainyun.com/MTMxMTM4MA==_
+我用的是雨云，这是我的邀请链接，拿它[注册有 5 折优惠券](https://www.rainyun.com/MTMxMTM4MA==_)
 
-作者主页：https://space.bilibili.com/353406189
+
+[作者主页](https://space.bilibili.com/353406189)
