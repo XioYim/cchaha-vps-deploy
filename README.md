@@ -1,5 +1,6 @@
 # cchaha-vps-deploy
 
+视频说明：https://www.bilibili.com/video/BV1g3CzznEu5
 
 让 Claude Code 跑在VPS服务器上，用你自己的订阅账号。然后用的是很强大的开源项目[cc-haha](https://github.com/NanmiCoder/cc-haha)链接双端。
 
