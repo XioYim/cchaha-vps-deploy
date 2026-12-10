@@ -15,6 +15,3 @@
 ## 还没有 VPS
 
 我用的是雨云，这是我的邀请链接，拿它[注册有 5 折优惠券](https://www.rainyun.com/MTMxMTM4MA==_)
-
-
-[作者主页](https://space.bilibili.com/353406189)
